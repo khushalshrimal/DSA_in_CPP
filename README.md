@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0560-subarray-sum-equals-k) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0242-valid-anagram) |
 | [0443-string-compression](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/khushalshrimal/DSA_in_CPP/tree/master/1910-remove-all-occurrences-of-a-substring) |
